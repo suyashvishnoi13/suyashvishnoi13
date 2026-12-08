@@ -1,134 +1,79 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<h1>Hi 👋, I'm Suyash Vishnoi</h1>
+<!-- HERO BANNER -->
+<img src="./assets/hero-banner.svg" alt="Suyash Vishnoi — AI/ML Engineer, Computer Vision, GenAI &amp; Systems" width="100%" />
 
-<h3>Software Development Engineer &nbsp;|&nbsp; Backend &amp; Full Stack &nbsp;|&nbsp; AI/ML</h3>
+<br/><br/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=820&lines=Building+scalable+backend+systems+%F0%9F%9A%80;Developing+full-stack+applications+%F0%9F%92%BB;Exploring+RAG+and+Generative+AI+%F0%9F%A4%96;1000%2B+DSA+problems+solved+%F0%9F%8F%86;Published+researcher+%7C+IC3+2026+%F0%9F%93%84" alt="Animated typing banner"/>
+<!-- ANIMATED TYPING TAGLINE -->
+<a href="https://github.com/suyashvishnoi13">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=38&lines=Building+Multimodal+GenAI+%26+RAG+Platforms;Engineering+Real-Time+Computer+Vision+Systems;Deploying+PyTorch+Models+with+FastAPI+%26+Streamlit;Solving+Graph+%26+Shortest-Path+Problems+in+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPEN%20TO-SDE%20%7C%20BACKEND%20%7C%20FULL%20STACK-2ea44f?style=for-the-badge" alt="Open to opportunities"/>
+<!-- QUICK ACTION & PROFILE METRIC BADGES -->
+<p>
+  <a href="https://github.com/suyashvishnoi13?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-7_Featured-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="7 Featured Projects"/>
+  </a>
+  <a href="https://postergeneration.netlify.app/">
+    <img src="https://img.shields.io/badge/GenAI_Live_Demo-Poster_Studio-2EA44F?style=for-the-badge&logo=netlify&logoColor=white" alt="Poster Generator Live Demo"/>
+  </a>
+  <a href="https://ai-code-intelligence-platform.vercel.app/">
+    <img src="https://img.shields.io/badge/AI_Live_Demo-Code_Intelligence-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Code Clone Detection Live Demo"/>
+  </a>
+  <!-- Uncomment and replace with your actual links when ready:
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  -->
+</p>
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/suyash-vishnoi-a98179343/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:suyash.vishnoi13@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://leetcode.com/u/justcodegood"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="https://www.codechef.com/users/justcodeheavy"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=suyashvishnoi13&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=suyashvishnoi13&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/suyashvishnoi13?style=flat-square&color=8B5CF6&label=FOLLOWERS" alt="GitHub Followers"/>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ Engineering Focus
 
-I'm a **Computer Science undergraduate at Jaypee Institute of Information Technology, Noida**, with a CGPA of **8.3/10**. I enjoy building backend systems, full-stack applications, and AI-powered products that solve practical problems.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔭 What I Build
-
-- Python backend applications and REST APIs
-- Full-stack web applications
-- Generative AI and RAG-based applications
-- Computer vision and machine learning systems
-
-### 🌱 Currently Exploring
-
-- Backend architecture and system design
-- Generative AI, RAG, and NLP
-- Scalable and maintainable software systems
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 Experience
-
-- Software Engineer Intern at Orryworx Pvt. Ltd.
-- Python backend development and REST APIs
-- Debugging, performance analysis, and structured testing
-
-### 🏆 Highlights
-
-- 1,000+ DSA problems solved
-- Peak CodeChef rating of 1700
-- Research publication at IC3 2026
-- B.Tech CSE, expected graduation: May 2027
-
-</td>
-</tr>
-</table>
-
-💬 **Ask me about:** Python, Flask, REST APIs, SQL, DSA, OOP, DBMS, Machine Learning, NLP, RAG, and Computer Vision.
-
-🤝 **Interested in:** Software engineering, backend development, AI/ML projects, and open-source collaboration.
+<div align="center">
+  <img src="./assets/focus-areas.svg" alt="Core Engineering Pillars: GenAI &amp; Transformers, Computer Vision, APIs &amp; ML Apps, Systems &amp; Algorithms" width="100%" />
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack &amp; Tooling
 
-### 💻 Languages
+<div align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,py,js,java" alt="Programming languages"/>
-</p>
+<!-- Core Languages, Frameworks & Infra Icons -->
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,fastapi,flask,opencv,sqlite,git,github,vscode&theme=dark" alt="Core Tech Stack" />
+</a>
 
-### 🎨 Frontend Development
+<br/><br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js" alt="Frontend technologies"/>
-</p>
+<!-- Specialized AI / ML / CV Stack Badges -->
+<img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=0F172A" alt="YOLOv8"/>
+<img src="https://img.shields.io/badge/Vision_LLMs-6366F1?style=flat-square&logo=openai&logoColor=white" alt="Vision LLMs"/>
+<img src="https://img.shields.io/badge/RAG_Pipelines-0EA5E9?style=flat-square&logo=databricks&logoColor=white" alt="RAG"/>
+<img src="https://img.shields.io/badge/FLUX_Diffusion-A855F7?style=flat-square&logo=huggingface&logoColor=white" alt="FLUX"/>
+<img src="https://img.shields.io/badge/CodeBERT-F59E0B?style=flat-square&logo=huggingface&logoColor=0F172A" alt="CodeBERT"/>
+<img src="https://img.shields.io/badge/mBART-10B981?style=flat-square&logo=googletranslate&logoColor=white" alt="mBART"/>
+<img src="https://img.shields.io/badge/ResNet_%26_EfficientNet-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="ResNet &amp; EfficientNet"/>
+<img src="https://img.shields.io/badge/EasyOCR-38BDF8?style=flat-square&logo=opencv&logoColor=0F172A" alt="EasyOCR"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Graph_DSA-F97316?style=flat-square&logo=cplusplus&logoColor=white" alt="Graph DSA"/>
 
-### ⚙️ Backend & APIs
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask,nodejs,py" alt="Backend technologies"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" alt="REST APIs"/>
-</p>
-
-### 🗄️ Databases & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,aws" alt="Databases and cloud"/>
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,py" alt="AI and machine learning"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
-<img src="https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge" alt="NLP"/>
-<img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge" alt="Transformers"/>
-<img src="https://img.shields.io/badge/YOLOv8-111827?style=for-the-badge" alt="YOLOv8"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/EasyOCR-0D9488?style=for-the-badge" alt="EasyOCR"/>
-</p>
-
-### 🔧 Tools & Core Computer Science
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,vscode" alt="Development tools"/>
-</p>
-
-`Data Structures & Algorithms` · `OOP` · `DBMS` · `Operating Systems` · `Computer Networks` · `System Design` · `Unit Testing` · `Debugging`
+</div>
 
 ---
 
@@ -138,18 +83,24 @@ I'm a **Computer Science undergraduate at Jaypee Institute of Information Techno
 <tr>
 <td width="50%" valign="top">
 
-<h3>🚀 01. Poster Generator</h3>
+<a href="https://postergeneration.netlify.app/">
+  <img src="./assets/project-01-poster.svg" alt="Poster Generator Architecture Preview" width="100%" />
+</a>
 
+<h3>🚀 01. Poster Generator</h3>
 <strong>Generative AI Web App</strong>
 
 A multimodal content-creation platform combining generative AI, retrieval-augmented generation, and vision-language capabilities.
 
-- Combines AI-powered content creation with contextual retrieval.
-- Uses vision-language capabilities and FLUX-based image generation.
+- Combines AI-powered content creation with contextual retrieval (`RAG`).
+- Uses vision-language capabilities and `FLUX`-based image generation.
 
-<strong>Tech:</strong> <code>Python</code> <code>RAG</code> <code>Vision LLMs</code> <code>FLUX</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=flat-square" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Vision_LLMs-8B5CF6?style=flat-square" alt="Vision LLMs"/>
+  <img src="https://img.shields.io/badge/FLUX-EC4899?style=flat-square" alt="FLUX"/>
+</p>
 
 <a href="https://postergeneration.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-2ea44f?style=for-the-badge&logo=netlify&logoColor=white" alt="Live demo"/></a>
 <a href="https://github.com/suyashvishnoi13/poster_generation"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
@@ -157,38 +108,51 @@ A multimodal content-creation platform combining generative AI, retrieval-augmen
 </td>
 <td width="50%" valign="top">
 
-<h3>🚇 02. MetroGo</h3>
+<a href="https://github.com/suyashvishnoi13/metro-go-project">
+  <img src="./assets/project-02-metrogo.svg" alt="MetroGo Graph Shortest Path Preview" width="100%" />
+</a>
 
+<h3>🚇 02. MetroGo</h3>
 <strong>C++ Metro Route Planner</strong>
 
 A metro route-planning application that models stations and connectivity using graph data structures and shortest-path algorithms.
 
-- Represents metro networks through graph structures.
-- Calculates efficient journeys using shortest-path techniques.
+- Represents metro networks through structured graph representations.
+- Calculates efficient journeys using shortest-path routing techniques.
 
-<strong>Tech:</strong> <code>C++</code> <code>DSA</code> <code>Graph Algorithms</code> <code>Shortest Path</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/DSA-F59E0B?style=flat-square" alt="DSA"/>
+  <img src="https://img.shields.io/badge/Graph_Algorithms-06B6D4?style=flat-square" alt="Graph Algorithms"/>
+  <img src="https://img.shields.io/badge/Shortest_Path-10B981?style=flat-square" alt="Shortest Path"/>
+</p>
 
 <a href="https://github.com/suyashvishnoi13/metro-go-project"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔍 03. Code Clone Detection</h3>
+<a href="https://ai-code-intelligence-platform.vercel.app/">
+  <img src="./assets/project-03-codeclone.svg" alt="Code Clone Detection Architecture Preview" width="100%" />
+</a>
 
-<strong>Software Engineering & Code Intelligence</strong>
+<h3>🔍 03. Code Clone Detection</h3>
+<strong>Software Engineering &amp; Code Intelligence</strong>
 
 A code-similarity detection system using transformer-based representations to identify potentially duplicated source code.
 
-- Uses CodeBERT-based representations for code similarity.
-- Applies NLP and machine learning techniques to code analysis.
+- Uses `CodeBERT`-based representations for semantic code similarity.
+- Applies NLP and machine learning techniques to automated code analysis.
 
-<strong>Tech:</strong> <code>Python</code> <code>CodeBERT</code> <code>NLP</code> <code>ML</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/CodeBERT-6366F1?style=flat-square" alt="CodeBERT"/>
+  <img src="https://img.shields.io/badge/NLP-0EA5E9?style=flat-square" alt="NLP"/>
+  <img src="https://img.shields.io/badge/ML-10B981?style=flat-square" alt="ML"/>
+</p>
 
 <a href="https://ai-code-intelligence-platform.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
 <a href="https://github.com/suyashvishnoi13/code-clone-detector"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
@@ -196,148 +160,141 @@ A code-similarity detection system using transformer-based representations to id
 </td>
 <td width="50%" valign="top">
 
-<h3>🌐 04. Real-Time Speech Translator</h3>
+<a href="https://github.com/suyashvishnoi13/realtime-voice-translation">
+  <img src="./assets/project-04-speech.svg" alt="Real-Time Speech Translator Pipeline Preview" width="100%" />
+</a>
 
+<h3>🌐 04. Real-Time Speech Translator</h3>
 <strong>Multilingual Translation Web App</strong>
 
-A multilingual translation application using a Python backend and transformer-based language translation.
+A multilingual translation application powered by a Python backend and transformer-based language translation.
 
-- Integrates language translation through mBART.
-- Uses a Flask backend and REST API architecture.
+- Integrates neural language translation through `mBART`.
+- Built with a `Flask` backend and clean `REST API` architecture.
 
-<strong>Tech:</strong> <code>Flask</code> <code>Python</code> <code>mBART</code> <code>REST API</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/mBART-10B981?style=flat-square" alt="mBART"/>
+  <img src="https://img.shields.io/badge/REST_API-38BDF8?style=flat-square" alt="REST API"/>
+</p>
 
 <a href="https://github.com/suyashvishnoi13/realtime-voice-translation"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧠 05. Image Forgery Detection</h3>
+<a href="https://github.com/suyashvishnoi13/image_detection">
+  <img src="./assets/project-05-forgery.svg" alt="Image Forgery Detection Pipeline Preview" width="100%" />
+</a>
 
-<strong>Deep Learning & Computer Vision</strong>
+<h3>🧠 05. Image Forgery Detection</h3>
+<strong>Deep Learning &amp; Computer Vision</strong>
 
 An image-analysis application that uses deep learning to identify potential digital image forgery.
 
-- Applies ResNet-based image analysis.
-- Uses PyTorch for model development and Streamlit for the application interface.
+- Applies `ResNet`-based deep visual feature analysis.
+- Uses `PyTorch` for model development and `Streamlit` for the interactive UI.
 
-<strong>Tech:</strong> <code>Python</code> <code>ResNet</code> <code>PyTorch</code> <code>Streamlit</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/ResNet-EC4899?style=flat-square" alt="ResNet"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
 
 <a href="https://github.com/suyashvishnoi13/image_detection"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🚦 06. TrafficVision AI</h3>
+<a href="https://github.com/suyashvishnoi13/Automated-Photo-Identification-and-Classification-for-Traffic-Violations-Using-Computer-Vision">
+  <img src="./assets/project-06-traffic.svg" alt="TrafficVision AI Detection Preview" width="100%" />
+</a>
 
+<h3>🚦 06. TrafficVision AI</h3>
 <strong>AI-Powered Traffic Violation Detection</strong>
 
 A computer-vision system designed to detect traffic violations and generate digital evidence.
 
-- Detects helmet violations and triple riding using YOLOv8.
-- Uses EasyOCR for vehicle registration number extraction.
-- Generates digital evidence and stores records in SQLite.
-- Provides an interactive Streamlit analytics dashboard.
+- Detects helmet violations and triple riding using `YOLOv8` &amp; `OpenCV`.
+- Extracts vehicle registration numbers via `EasyOCR`, stores evidence in `SQLite`, and surfaces insights in a `Streamlit` dashboard.
 
-<strong>Tech:</strong> <code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>EasyOCR</code> <code>PyTorch</code> <code>Streamlit</code> <code>SQLite</code>
-
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/EasyOCR-38BDF8?style=flat-square" alt="EasyOCR"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
 
 <a href="https://github.com/suyashvishnoi13/Automated-Photo-Identification-and-Classification-for-Traffic-Violations-Using-Computer-Vision"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>
 
 </td>
 </tr>
-</table>
 
----
-
-## 🔬 Research Publication
-
-### Hybrid Code Clone Detection — IC3 2026
-
-Co-authored research on a hybrid code-clone detection framework combining syntactic analysis, semantic embeddings, and machine learning.
-
-- Reported **74.4% accuracy** in the supplied project summary.
-
-**Topics:** `Machine Learning` · `Semantic Embeddings` · `Code Analysis`
-
-<img src="https://img.shields.io/badge/IC3_2026-Published-blue?style=for-the-badge" alt="IC3 2026 publication"/>
-
----
-
-## 💼 Professional Experience
-
-### Software Engineer Intern — Orryworx Pvt. Ltd.
-
-**Remote | June 2026 – July 2026**
-
-- Developed Python backend features and REST APIs for an OTT streaming platform using modular design, reducing the deployment cycle from approximately **5 days to 4 days**.
-- Debugged memory and performance issues through systematic troubleshooting and root-cause analysis, contributing to application uptime improving from approximately **96% to 98.5%**.
-- Designed and executed structured backend test cases, helping reduce regression incidents from **8 to 6 per release**.
-
----
-
-## 🏆 Achievements
-
-<table>
+<!-- Full-Width Spotlight Row for Project 07 (Eliminates empty half-cell) -->
 <tr>
-<td align="center" width="33%">
-<h2>🧠 1,000+</h2>
-<strong>DSA Problems Solved</strong>
-</td>
-<td align="center" width="33%">
-<h2>⭐ 1700</h2>
-<strong>Peak CodeChef Rating</strong>
-</td>
-<td align="center" width="33%">
-<h2>📄 IC3 2026</h2>
-<strong>Research Publication</strong>
+<td colspan="2" valign="top">
+
+<img src="./assets/project-07-deepfake.svg" alt="Deepfake Detection System Spotlight Preview" width="100%" />
+
+<h3>🕵️ 07. Deepfake Detection System — <em>Media Authenticity Spotlight</em></h3>
+<strong>Deep Learning &amp; Media Authenticity Analysis</strong>
+
+A deep learning application that analyzes visual media and classifies images as real or potentially deepfake/manipulated.
+
+- Uses a fine-tuned `EfficientNet-B0` model for binary real/fake image classification.
+- Implements inference using `PyTorch` with image preprocessing via `PIL`, served through a `FastAPI` REST backend.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/EfficientNet--B0-A855F7?style=flat-square" alt="EfficientNet-B0"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-38BDF8?style=flat-square" alt="Computer Vision"/>
+</p>
+
+<!-- Add your GitHub repository link here once available -->
+<img src="https://img.shields.io/badge/Repository-Publishing_Soon-334155?style=for-the-badge&logo=github&logoColor=white" alt="Repository Coming Soon"/>
+
 </td>
 </tr>
 </table>
 
-- 🎓 **Education:** CGPA 8.3/10 at JIIT Noida.
-- ⚙️ **Backend Engineering:** Deployment cycle reduced from approximately 5 days to 4 days.
-- 📈 **Reliability:** Application uptime improved from approximately 96% to 98.5%.
-- 🧪 **Testing:** Regression incidents reduced from 8 to 6 per release.
-
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Analytics &amp; Activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=suyashvishnoi13&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/github/followers/suyashvishnoi13?label=Followers&style=for-the-badge&logo=github&color=0e75b6" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/last-commit/suyashvishnoi13/portfolio?label=Portfolio%20Last%20Commit&style=for-the-badge&color=2ea44f" alt="Portfolio last commit"/>
-
-</div>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-I'm interested in **Software Development Engineer, Backend, and Full Stack** opportunities. Let's connect and build something useful.
+<table>
+  <tr>
+    <td align="center" width="52%">
+      <img src="https://github-readme-stats.vercel.app/api?username=suyashvishnoi13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7&text_color=E2E8F0&rank_icon=github" alt="Suyash Vishnoi GitHub Stats" width="100%" />
+    </td>
+    <td align="center" width="48%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyashvishnoi13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<a href="mailto:suyash.vishnoi13@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/suyash-vishnoi-a98179343/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/suyashvishnoi13"><img src="https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://streak-stats.demolab.com/?user=suyashvishnoi13&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
 
 <br/><br/>
 
-<i>Build thoughtfully. Learn continuously. Ship things that matter. 🚀</i>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyashvishnoi13&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=34D399&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/footer-wave.svg" alt="Footer Banner" width="100%" />
 </div>
